@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios</title>
+
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <img src="/img/logoo.jpg" alt="Logo" class="logo">
+
+        <h2>Servicios</h2>
+
+        <form id="servicioForm">
+
+            <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Nombre del servicio"
+                    required>
+
+            <input
+                    type="text"
+                    id="descripcion"
+                    placeholder="Descripción"
+                    required>
+
+            <input
+                    type="number"
+                    id="duracion"
+                    placeholder="Duración (minutos)"
+                    required>
+
+            <input
+                    type="number"
+                    id="precio"
+                    placeholder="Precio"
+                    required>
+
+            <button type="submit">
+                Crear Servicio
+            </button>
+
+        </form>
+
+        <br>
+
+        <button onclick="location.href='/dashboard.html'">
+            Volver al Dashboard
+        </button>
+
+        <hr>
+
+        <h3>Servicios Registrados</h3>
+
+        <div id="listaServicios"></div>
+
+    </div>
+
+</div>
+
+<script src="/js/servicios.js"></script>
+
+</body>
+</html>

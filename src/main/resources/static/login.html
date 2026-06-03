@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión</title>
+
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <img src="/img/logoo.jpg" alt="Logo" class="logo">
+
+        <h2>Iniciar Sesión</h2>
+
+        <form id="loginForm">
+
+            <input
+                    type="email"
+                    id="correo"
+                    placeholder="Correo electrónico"
+                    required>
+
+            <input
+                    type="password"
+                    id="contrasena"
+                    placeholder="Contraseña"
+                    required>
+
+            <button type="submit">
+                Ingresar
+            </button>
+
+        </form>
+
+        <p id="mensaje"></p>
+
+        <div style="text-align:center; margin-top:15px;">
+            <a href="/registro.html">
+                ¿No tienes cuenta? Regístrate
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/js/login.js"></script>
+
+</body>
+</html>

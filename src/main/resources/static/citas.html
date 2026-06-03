@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citas</title>
+
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <img src="/img/logoo.jpg" alt="Logo" class="logo">
+
+        <h2>Agendar Cita</h2>
+
+        <form id="citaForm">
+
+            <select id="servicio" required>
+                <option value="">Seleccione un servicio</option>
+            </select>
+
+            <input
+                    type="datetime-local"
+                    id="fechaHora"
+                    required>
+
+            <button type="submit">
+                Agendar Cita
+            </button>
+
+        </form>
+
+        <br>
+
+        <button onclick="location.href='/dashboard.html'">
+            Volver al Dashboard
+        </button>
+
+        <hr>
+
+        <h3>Mis Citas</h3>
+
+        <div id="listaCitas"></div>
+
+    </div>
+
+</div>
+
+<script src="/js/citas.js"></script>
+
+</body>
+</html>
