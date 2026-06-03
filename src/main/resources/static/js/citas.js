@@ -30,6 +30,8 @@ async function cargarServicios() {
     const select =
         document.getElementById("servicio");
 
+    select.innerHTML = "";
+
     servicios.forEach(servicio => {
 
         select.innerHTML += `
@@ -43,6 +45,14 @@ async function cargarServicios() {
 async function crearCita(e) {
 
     e.preventDefault();
+
+    const confirmar = confirm(
+        "¿Deseas agendar esta cita?"
+    );
+
+    if (!confirmar) {
+        return;
+    }
 
     const cita = {
 
@@ -77,7 +87,11 @@ async function crearCita(e) {
 
     } else {
 
-        alert("No fue posible registrar la cita");
+        const mensaje = await respuesta.text();
+
+        alert(
+            mensaje || "No fue posible registrar la cita"
+        );
     }
 }
 
@@ -125,6 +139,14 @@ async function cargarCitas() {
 }
 
 async function cancelarCita(id) {
+
+    const confirmar = confirm(
+        "¿Estás seguro de cancelar esta cita?"
+    );
+
+    if (!confirmar) {
+        return;
+    }
 
     await fetch(
         `${API_CITAS}/${id}/cancelar`,

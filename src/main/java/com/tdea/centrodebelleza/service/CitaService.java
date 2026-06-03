@@ -99,4 +99,10 @@ public class CitaService {
 
         citaRepository.save(cita);
     }
+    public Cita buscarPorId(Long id) {
+
+    return citaRepository.findById(id)
+            .orElseThrow(() ->
+                    new RuntimeException("Cita no encontrada"));
+}
 }

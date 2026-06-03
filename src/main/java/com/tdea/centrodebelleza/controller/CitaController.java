@@ -27,6 +27,12 @@ public class CitaController {
         return citaService.listar();
     }
 
+    @GetMapping("/{id}")
+    public Cita buscarPorId(@PathVariable Long id) {
+
+        return citaService.buscarPorId(id);
+    }
+
     @PatchMapping("/{id}/cancelar")
     public String cancelar(@PathVariable Long id) {
 

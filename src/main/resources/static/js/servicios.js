@@ -31,6 +31,14 @@ async function crearServicio(e) {
 
     e.preventDefault();
 
+    const confirmar = confirm(
+        "¿Deseas crear este servicio?"
+    );
+
+    if (!confirmar) {
+        return;
+    }
+
     const servicio = {
 
         nombre: document.getElementById("nombre").value,
@@ -111,6 +119,14 @@ async function cargarServicios() {
 }
 
 async function eliminarServicio(id) {
+
+    const confirmar = confirm(
+        "¿Estás seguro de eliminar este servicio?"
+    );
+
+    if (!confirmar) {
+        return;
+    }
 
     await fetch(`${API}/${id}`, {
 
